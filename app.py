@@ -5,6 +5,9 @@ import plotly.express as px
 from data import get_mock_product_data, get_current_prices
 from analysis import analyze_price_trends, get_recommendation, find_best_platform, get_price_history_by_platform
 
+# Clear cache on page reload to ensure fresh data
+st.cache_data.clear()
+
 # Page configuration
 st.set_page_config(
     page_title="Price Checker",
